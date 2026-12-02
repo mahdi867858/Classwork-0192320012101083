@@ -1,0 +1,141 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #eef2f6;
+  color: #333333;
+  margin: 0;
+  padding: 20px 15px;
+}
+
+.card {
+  width: 440px;
+  max-width: 100%;
+  margin: 10px auto;
+  background-color: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.card:hover {
+  box-shadow: 0 8px 16px 0 rgba(0, 0, 0, 0.2);
+}
+
+.card-header {
+  background-color: #1e3a5f;
+  color: #ffffff;
+  text-align: center;
+  padding: 28px 20px 22px 20px;
+  border-bottom: 4px solid #3b82f6;
+}
+
+.photo-box {
+  width: 140px;
+  height: 140px;
+  margin: 0 auto 14px auto;
+  border: 4px solid #ffffff;
+  border-radius: 50%;
+  overflow: hidden;
+  background-color: #ffffff;
+}
+
+.photo-box img {
+  width: 118%;
+  height: 118%;
+  object-fit: cover;
+  margin-left: -9%;
+  margin-top: -5%;
+}
+
+.name {
+  margin: 0;
+  font-size: 24px;
+  color: #ffffff;
+}
+
+.title {
+  margin: 6px 0 0 0;
+  font-size: 14px;
+  color: #cbd5e1;
+}
+
+.card-body {
+  padding: 20px 24px 6px 24px;
+  text-align: left;
+}
+
+.section {
+  margin-bottom: 16px;
+}
+
+.section h2 {
+  font-size: 14px;
+  color: #1e3a5f;
+  margin: 0 0 8px 0;
+  padding-bottom: 4px;
+  border-bottom: 1px solid #e5e7eb;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.intro {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #4b5563;
+}
+
+.info-box {
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-left: 4px solid #1e3a5f;
+  border-radius: 6px;
+  padding: 12px 14px;
+}
+
+.info-box p {
+  margin: 6px 0;
+  font-size: 14px;
+  line-height: 1.4;
+  color: #374151;
+}
+
+.info-box a {
+  color: #1e3a5f;
+  text-decoration: none;
+}
+
+.info-box a:hover {
+  text-decoration: underline;
+}
+
+.card-footer {
+  padding: 4px 24px 24px 24px;
+  text-align: center;
+}
+
+.btn {
+  display: block;
+  width: 100%;
+  height: 42px;
+  line-height: 42px;
+  background-color: #1e3a5f;
+  color: #ffffff;
+  text-align: center;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: #2b5486;
+}
